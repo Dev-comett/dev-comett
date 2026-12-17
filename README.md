@@ -16,7 +16,7 @@
 
 <!-- Status Banner -->
 <a href="https://www.cal.eu/devansh">
-  <img src="https://img.shields.io/badge/STATUS-%E2%97%8F_Connect with me!-00FF41?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/STATUS-%E2%97%8F_Connect_with_me!-00FF41?style=for-the-badge&labelColor=000000" />
 </a>
 &nbsp;
 <a href="https://www.cal.eu/devansh">
@@ -35,7 +35,7 @@
 
 ---
 
-<img align="right" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="400"/>
+<img align="right" src="https://raw.githubusercontent.com/dev-comett/dev-comett/output/github-contribution-grid-snake-dark.svg" width="400"/>
 
 ## `> whoami`
 
@@ -44,7 +44,7 @@ name:        Devansh Mishra
 alias:       dev-comett
 role:        DevSecOps Engineer · AI-Automation
 location:    Hyderabad, India 🇮🇳
-education:   B.Tech in CSE 
+education:   B.Tech in CSE
 engagement:  Freelance · Remote · Async-friendly
 focus:
   - Cloud-Native Infrastructure (AWS · GCP · Azure)
@@ -61,7 +61,12 @@ status:       [██████████████] OPERATIONAL
 
 ## `> systemctl status freelance.service`
 
-
+```
+● freelance.service - Devansh Mishra · DevSecOps & AI-Automation
+     Loaded: loaded (/etc/devansh/freelance.service; enabled)
+     Active: active (running) · accepting new clients
+       Mode: freelance · remote · async-friendly
+    Booking: www.cal.eu/devansh
 ```
 
 ### `> services --available`
@@ -77,7 +82,7 @@ status:       [██████████████] OPERATIONAL
 ### `> tz --overlap`
 
 ```
-[*] US Eastern   →  19:00–23:00 IST  ⇄  09:30–13:30 EST
+[*] US Eastern   →  19:00–23:00 IST  ⇄  09:30–13:30 EDT
 [*] UK / Europe  →  14:00–22:00 IST  ⇄  08:30–16:30 GMT
 [*] UAE / Gulf   →  11:30–22:00 IST  ⇄  10:00–20:30 GST
 ```
@@ -132,7 +137,7 @@ status:       [██████████████] OPERATIONAL
   <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=00FF41&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/Terrascan-2C3E50?style=for-the-badge&logoColor=00FF41&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=00FF41"/>
-  <img src="https://img.shields.io/badge/ISC2_CC-006400?style=for-the-badge&logo=isc2&logoColor=00FF41&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/ISC2_CC-006400?style=for-the-badge&logoColor=00FF41&labelColor=0d1117"/>
 </p>
 
 ### 🤖 AI / Automation
@@ -195,8 +200,8 @@ status:       [██████████████] OPERATIONAL
 ```
 > Initializing secure pipeline...
 > Loading security gates............[OK]
-> Connecting to EKS cluster..........[OK]
-> ArgoCD sync status..................[SYNCED ✓]
+> Connecting to EKS cluster.........[OK]
+> ArgoCD sync status................[SYNCED ✓]
 ```
 
 **Mission:** Fully automated, secure CI/CD pipeline for MERN stack applications deployed on AWS EKS.
@@ -218,7 +223,7 @@ status:       [██████████████] OPERATIONAL
 > Scanning Terraform PR...
 > Running Terrascan static analysis..[PASS ✓]
 > Invoking LLM review agent..........[FEEDBACK GENERATED]
-> Security shift-left enforced........[OK]
+> Security shift-left enforced.......[OK]
 ```
 
 **Mission:** AI-driven CI/CD pipeline that automates Terraform PR reviews using LLMs + static analysis.
@@ -263,8 +268,8 @@ status:       [██████████████] OPERATIONAL
 ```bash
 [NTRO · National Technical Research Organisation, New Delhi]
   └── BUILT → Internal data-discovery portal + CI/CD on GitHub Actions
-      ├── Throughput:        5,000+ records/day processed
-      ├── Manual ops cut:    ~80%
+      ├── Throughput:         5,000+ records/day processed
+      ├── Manual ops cut:     ~80%
       ├── System reliability: >99%
       └── Deploy reliability: +50% via CI/CD hardening
 
@@ -279,13 +284,13 @@ status:       [██████████████] OPERATIONAL
 ### 🏆 Products selected & awarded at national-level contests
 
 ```bash
-[Smart India Hackathon — Government of India ]
+[Smart India Hackathon — Government of India]
   └── BUILT & PITCHED → Smart Document Management (ICCR)  &  Centralized Product Search Web Portal (NTRO)
       └── Outcome: GRAND FINALIST  · 2022 & 2024
           (top tier — selected from 200,000+ student submissions)
 
 [Yukti Innovation Challenge — Ministry of Education / AICTE]
-  └── BUILT & PITCHED → Autonumous Land Mine Detector
+  └── BUILT & PITCHED → Autonomous Land Mine Detector
       └── Outcome: FINALIST  · 2023
 
 [IBM Project Contest]
@@ -293,7 +298,7 @@ status:       [██████████████] OPERATIONAL
       └── Outcome: WINNER  · 2024 & 2025  (back-to-back)
 ```
 
-> Five competitive selections. Three wins. Every one was a real shipped product, not a slide deck.
+> Five competitive selections. Two back-to-back wins. Every one was a real shipped product, not a slide deck.
 
 ### 📜 Certifications
 
@@ -301,9 +306,9 @@ status:       [██████████████] OPERATIONAL
 ISRO             →  Remote Sensing and Digital Image Analysis
 NPTEL            →  Google Cloud Platform Foundations
 ISC2             →  Certified in Cybersecurity (CC)
-Databricks       → Databricks Accredited Generative AI Fundamentals
+Databricks       →  Databricks Accredited Generative AI Fundamentals
 IBM              →  Agile Methodology
-Linux Foundation → DevOps and Site Reliability Engineering, GitOps
+Linux Foundation →  DevOps and Site Reliability Engineering, GitOps
 ```
 
 ---
@@ -330,9 +335,9 @@ Linux Foundation → DevOps and Site Reliability Engineering, GitOps
 
 ```
 Pinging dev-comett [Matrix Node Active]...
-Reply from www.cal.eu/devansh:    bytes=32 time<1ms TTL=64
-Reply from imdev411@gmail.com:    bytes=32 time<1ms TTL=64
-Reply from linkedin.com/in/dev-ice: bytes=32 time<1ms TTL=64
+Reply from www.cal.eu/devansh:       bytes=32 time<1ms TTL=64
+Reply from imdev411@gmail.com:       bytes=32 time<1ms TTL=64
+Reply from linkedin.com/in/dev-ice:  bytes=32 time<1ms TTL=64
 Packets sent = 3, received = 3, lost = 0 (0% loss)
 ```
 
