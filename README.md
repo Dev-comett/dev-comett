@@ -42,7 +42,7 @@
 ```yaml
 name:        Devansh Mishra
 alias:       dev-comett
-role:        DevOps Engineer · DevSecOps · AI-Automation
+role:        DevSecOps Engineer · AI-Automation
 location:    Hyderabad, India 🇮🇳
 education:   B.Tech in CSE 
 engagement:  Freelance · Remote · Async-friendly
@@ -61,18 +61,14 @@ status:       [██████████████] OPERATIONAL
 
 ## `> systemctl status freelance.service`
 
-```bash
-● freelance.service — Devansh Mishra · Solo Engineering Practice
-   Loaded: loaded (/etc/freelance/devansh.conf; enabled)
-   Active: active (accepting clients) since [now]
-   Mode:   Remote · Async-friendly · Fixed-price or Retainer
+
 ```
 
 ### `> services --available`
 
 | | Service | Typical engagement |
 |---|---|---|
-| 🛠 | **Production-grade internal tools & dashboards** (Next.js + AWS) | 1–3 weeks, fixed-price |
+| 🛠 | **Production-grade internal tools & dashboards** (Next.js + AWS) | 1–3 weeks |
 | 🤖 | **AI-augmented automation** (LLM workflows, agentic pipelines, Temporal) | Project or retainer |
 | 🔒 | **DevSecOps CI/CD pipelines** (GitHub Actions / Jenkins, Trivy, SonarQube, Terrascan) | Project or retainer |
 | ☁ | **Cloud infrastructure** (AWS EKS, Terraform, Helm, ArgoCD GitOps) | Project or retainer |
@@ -86,7 +82,7 @@ status:       [██████████████] OPERATIONAL
 [*] UAE / Gulf   →  11:30–22:00 IST  ⇄  10:00–20:30 GST
 ```
 
-> 📅 **[Book a 15-min intro call → www.cal.eu/devansh](https://www.cal.eu/devansh)**
+> 📅 **[Book a 15-min call → www.cal.eu/devansh](https://www.cal.eu/devansh)**
 
 ---
 
@@ -352,7 +348,7 @@ Packets sent = 3, received = 3, lost = 0 (0% loss)
 <div align="center">
 
 ```
-> "Most freelancers ship code. I ship the systems that keep it running."
+> "Most SWE ship code. I ship the systems that keep it running."
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer&fontColor=000000"/>
