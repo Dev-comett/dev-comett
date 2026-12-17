@@ -16,11 +16,11 @@
 
 <!-- Status Banner -->
 <a href="https://www.cal.eu/devansh">
-  <img src="https://img.shields.io/badge/STATUS-%E2%97%8F_ACCEPTING_CLIENTS-00FF41?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/STATUS-%E2%97%8F_Connect with me!-00FF41?style=for-the-badge&labelColor=000000" />
 </a>
 &nbsp;
 <a href="https://www.cal.eu/devansh">
-  <img src="https://img.shields.io/badge/%F0%9F%93%85_BOOK_A_CALL-15_min_intro-00FF41?style=for-the-badge&labelColor=000000" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%85_BOOK_A_CALL-15_min-00FF41?style=for-the-badge&labelColor=000000" />
 </a>
 
 <br/><br/>
